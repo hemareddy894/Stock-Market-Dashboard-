@@ -1,0 +1,16 @@
+
+/* Responsive tweaks */
+@media (max-width:900px){
+  .mp-sidebar{display:none}
+  .mp-main{padding:12px}
+  .mp-charts{height:380px}
+}
+
+@media (max-width:600px){
+  .mp-stats{grid-template-columns:repeat(2,1fr)}
+  .mp-right-col{width:100%}
+}
+
+/* Light theme overrides */
+.mp-theme.mp-light .mp-card{box-shadow:0 6px 18px rgba(9,30,66,0.04);background:#fff;color:#0b1220}
+
